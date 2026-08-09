@@ -1,0 +1,77 @@
+# 依赖与构建产物
+node_modules/
+.vite/
+dist/
+/build/
+out/
+/tools/godot/
+/clients/godot/.godot/
+/clients/godot/builds/
+/clients/godot/test-output/
+*.tsbuildinfo
+var/
+
+# 环境变量与本地凭证
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+auth.json
+credentials.json
+
+# 本地协作指令（包含个性化协作偏好，不进入 Git）
+AGENTS.md
+
+# 日志
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# 临时中间文件与本地工具状态
+docs/tmp/
+tmp/
+temp/
+tmp_*.json
+tmp-*.png
+*cookie*.txt
+.local/
+.codex-logs/
+.codex-tmp/
+.weclaw/
+.claude/
+.obsidian/
+
+# 系统与 IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 测试与覆盖率
+coverage/
+test-results/
+
+# 备份与打包文件
+backups/
+*.bak
+*.backup
+*_backup*
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Python 缓存
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

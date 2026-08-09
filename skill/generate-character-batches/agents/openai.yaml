@@ -1,0 +1,4 @@
+interface:
+  display_name: "批量生成人物"
+  short_description: "把自然语言人口需求编译为可审计的零模型人物批次工具"
+  default_prompt: "使用 $generate-character-batches 为当前人生生成一批满足公开身份与特殊约束的人物。"

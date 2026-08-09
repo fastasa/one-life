@@ -1,0 +1,237 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1785672000000,
+      "tag": "0000_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1785675000000,
+      "tag": "0001_world_clock_skeleton",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1785678000000,
+      "tag": "0002_first_room_scene",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1785681000000,
+      "tag": "0003_character_state",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1785684000000,
+      "tag": "0004_continuous_runtime",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1785687000000,
+      "tag": "0005_movement_paths",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1785690000000,
+      "tag": "0006_spatial_perception",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1785693000000,
+      "tag": "0007_sound_duration_bound",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1785696000000,
+      "tag": "0008_scene_object_states",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1785699000000,
+      "tag": "0009_conversation_runtime",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1785785400000,
+      "tag": "0010_model_runtime_settings",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1785902400000,
+      "tag": "0011_fix_mechanism_collider",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "7",
+      "when": 1785939600000,
+      "tag": "0012_player_identity",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "7",
+      "when": 1786089600000,
+      "tag": "0013_world_entities",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1786093200000,
+      "tag": "0014_movable_box_world_entity",
+      "breakpoints": true
+    },
+    {
+      "idx": 15,
+      "version": "7",
+      "when": 1786096800000,
+      "tag": "0015_observable_geometry_and_character_appearance",
+      "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "7",
+      "when": 1786100400000,
+      "tag": "0016_character_subjects_and_small_item_locations",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1786104000000,
+      "tag": "0017_nested_wearables_and_containers",
+      "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "7",
+      "when": 1786107600000,
+      "tag": "0018_two_hand_character_slot",
+      "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "7",
+      "when": 1786111200000,
+      "tag": "0019_character_generation_and_facets",
+      "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "7",
+      "when": 1786114800000,
+      "tag": "0020_olfactory_sources",
+      "breakpoints": true
+    },
+    {
+      "idx": 21,
+      "version": "7",
+      "when": 1786118400000,
+      "tag": "0021_world_entity_integrity",
+      "breakpoints": true
+    },
+    {
+      "idx": 22,
+      "version": "7",
+      "when": 1786122000000,
+      "tag": "0022_character_observation_memory",
+      "breakpoints": true
+    },
+    {
+      "idx": 23,
+      "version": "7",
+      "when": 1786125600000,
+      "tag": "0023_character_facet_knowledge",
+      "breakpoints": true
+    },
+    {
+      "idx": 24,
+      "version": "7",
+      "when": 1786129200000,
+      "tag": "0024_character_generation_batches",
+      "breakpoints": true
+    },
+    {
+      "idx": 25,
+      "version": "7",
+      "when": 1786132800000,
+      "tag": "0025_backfill_active_character_generation_anchors",
+      "breakpoints": true
+    },
+    {
+      "idx": 26,
+      "version": "7",
+      "when": 1786204800000,
+      "tag": "0026_character_event_skeletons",
+      "breakpoints": true
+    },
+    {
+      "idx": 27,
+      "version": "7",
+      "when": 1786291200000,
+      "tag": "0027_unify_character_experiences",
+      "breakpoints": true
+    },
+    {
+      "idx": 28,
+      "version": "7",
+      "when": 1786323600000,
+      "tag": "0028_world_entity_container_capacity",
+      "breakpoints": true
+    },
+    {
+      "idx": 29,
+      "version": "7",
+      "when": 1786327200000,
+      "tag": "0029_shared_world_events",
+      "breakpoints": true
+    },
+    {
+      "idx": 30,
+      "version": "7",
+      "when": 1786330800000,
+      "tag": "0030_unified_world_event_system",
+      "breakpoints": true
+    },
+    {
+      "idx": 31,
+      "version": "7",
+      "when": 1786334400000,
+      "tag": "0031_finish_world_entity_state_unification",
+      "breakpoints": true
+    },
+    {
+      "idx": 32,
+      "version": "7",
+      "when": 1786338000000,
+      "tag": "0032_character_experience_projection_v4",
+      "breakpoints": true
+    }
+  ]
+}

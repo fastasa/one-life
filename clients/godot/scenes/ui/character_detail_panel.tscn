@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/character_detail_panel.gd" id="1_panel"]
+
+[node name="CharacterDetailPanel" type="PanelContainer"]
+visible = false
+mouse_filter = 0
+script = ExtResource("1_panel")

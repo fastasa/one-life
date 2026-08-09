@@ -1,0 +1,4 @@
+interface:
+  display_name: "一生 UI 制作规范"
+  short_description: "统一一生项目的控件、状态、排版、交互细节与视觉验收规则"
+  default_prompt: "使用 $one-life-ui 设计或修改“一生”界面，并按项目规范完成视觉与交互验收。"

@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"0226f7d1ddf4ba82","type":"text","text":"创建第一个角色","x":200,"y":-360,"width":250,"height":27},
+		{"id":"648c2b86921b546d","type":"text","text":"世界","x":200,"y":-134,"width":250,"height":27},
+		{"id":"176624ac903927f1","x":660,"y":-560,"width":360,"height":27,"type":"text","text":"设置性别、年龄、技能、身体与决策倾向"},
+		{"id":"4d458556b82203af","x":1109,"y":-587,"width":250,"height":27,"type":"text","text":"正常聊天"},
+		{"id":"9c563ef7365d30a8","type":"text","text":"开始时间固定","x":660,"y":-48,"width":250,"height":27},
+		{"id":"113ac0b4122eba5d","type":"text","text":"时间流逝，倍率设置","x":660,"y":36,"width":250,"height":27},
+		{"id":"d7922d71e5ac5c24","type":"text","text":"第一版范围为 10m × 10m 单房间","x":660,"y":-134,"width":300,"height":27},
+		{"id":"dd09f12cba9af153","x":1031,"y":36,"width":250,"height":27,"type":"text","text":"时间流逝的影响"},
+		{"id":"8b5c564529f82b02","type":"text","text":"第一版技能、身体、决策与行动字典","x":1480,"y":-387,"width":320,"height":27},
+		{"id":"ba2b6b066bc00c59","type":"text","text":"聊天窗口","x":-160,"y":-240,"width":250,"height":27}
+	],
+	"edges":[
+		{"id":"1ad0689823753db7","fromNode":"ba2b6b066bc00c59","fromSide":"right","toNode":"0226f7d1ddf4ba82","toSide":"left"},
+		{"id":"535ae533e16763e0","fromNode":"ba2b6b066bc00c59","fromSide":"right","toNode":"648c2b86921b546d","toSide":"left"},
+		{"id":"2fe1d2e05335f31e","fromNode":"648c2b86921b546d","fromSide":"right","toNode":"d7922d71e5ac5c24","toSide":"left"},
+		{"id":"398fcfff3504457a","fromNode":"648c2b86921b546d","fromSide":"right","toNode":"9c563ef7365d30a8","toSide":"left"},
+		{"id":"cde0d3726ecd8d7f","fromNode":"648c2b86921b546d","fromSide":"right","toNode":"113ac0b4122eba5d","toSide":"left"},
+		{"id":"c06671718fc58120","fromNode":"0226f7d1ddf4ba82","fromSide":"right","toNode":"176624ac903927f1","toSide":"left"},
+		{"id":"e83042bd9389083e","fromNode":"176624ac903927f1","fromSide":"right","toNode":"4d458556b82203af","toSide":"left"},
+		{"id":"86cab37c2c31bd4a","fromNode":"4d458556b82203af","fromSide":"right","toNode":"8b5c564529f82b02","toSide":"left"},
+		{"id":"cf78ccb1c1b171dd","fromNode":"113ac0b4122eba5d","fromSide":"right","toNode":"dd09f12cba9af153","toSide":"left"}
+	]
+}

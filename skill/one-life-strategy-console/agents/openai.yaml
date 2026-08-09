@@ -1,0 +1,4 @@
+interface:
+  display_name: "一生战略指挥台"
+  short_description: "维护《一生》独立战略指挥台的结构、交互、数据与发布边界"
+  default_prompt: "使用 $one-life-strategy-console 维护《一生》战略指挥台，消除重复并更新可编辑闭环图。"
